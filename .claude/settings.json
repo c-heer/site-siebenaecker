@@ -1,0 +1,16 @@
+{
+  "enabledPlugins": {
+    "ai-memory-chaos@ai-memory-chaos": true
+  },
+  "extraKnownMarketplaces": {
+    "ai-memory-chaos": {
+      "source": {
+        "source": "github",
+        "repo": "c-heer/AiMemoryChaos",
+        "ref": "dev"
+      },
+      "autoUpdate": true
+    }
+  },
+  "autoMemoryEnabled": false
+}
