@@ -6,7 +6,7 @@
     "ai-memory-chaos": {
       "source": {
         "source": "github",
-        "repo": "c-heer/plugin-ai-memory-chaos",
+        "repo": "c-heer/claude-settings",
         "ref": "dev"
       },
       "autoUpdate": true
